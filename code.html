@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Afsal K J | Python Fullstack Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-background": "#191c1e",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed": "#131b2e",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#f7f9fb",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#7c839b",
+                        "primary": "#000000",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#2a1700",
+                        "on-tertiary-container": "#b87500",
+                        "surface-container-highest": "#e0e3e5",
+                        "on-surface": "#191c1e",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#131b2e",
+                        "on-secondary-fixed": "#001e2f",
+                        "inverse-primary": "#bec6e0",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#004c6e",
+                        "outline": "#76777d",
+                        "outline-variant": "#c6c6cd",
+                        "tertiary-fixed": "#ffddb8",
+                        "surface-tint": "#565e74",
+                        "secondary-container": "#39b8fd",
+                        "tertiary": "#000000",
+                        "on-surface-variant": "#45464d",
+                        "surface": "#f7f9fb",
+                        "secondary-fixed": "#c9e6ff",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "inverse-surface": "#2d3133",
+                        "on-tertiary-fixed": "#2a1700",
+                        "secondary-fixed-dim": "#89ceff",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "surface-container": "#eceef0",
+                        "inverse-on-surface": "#eff1f3",
+                        "primary-fixed-dim": "#bec6e0",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed": "#dae2fd",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-container-low": "#f2f4f6",
+                        "surface-variant": "#e0e3e5",
+                        "surface-dim": "#d8dadc",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary-container": "#004666",
+                        "background": "#f7f9fb",
+                        "secondary": "#006591"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "base": "8px",
+                        "section-padding-mobile": "64px",
+                        "section-padding": "120px"
+                    },
+                    fontFamily: {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "display-lg-mobile": ["Inter"],
+                        "label-mono": ["JetBrains Mono"]
+                    },
+                    fontSize: {
+                        "body-md": ["16px", { lineHeight: "1.5", fontWeight: "400" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "headline-md": ["32px", { lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "display-lg": ["64px", { lineHeight: "1.1", letterSpacing: "-0.04em", fontWeight: "800" }],
+                        "display-lg-mobile": ["40px", { lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "800" }],
+                        "label-mono": ["14px", { lineHeight: "1.0", letterSpacing: "0.05em", fontWeight: "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Grid Background Pattern */
+        .bg-grid-pattern {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(118, 119, 125, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(118, 119, 125, 0.05) 1px, transparent 1px);
+        }
+
+        /* Ambient Shadow */
+        .ambient-shadow-hover:hover {
+            box-shadow: 0px 10px 15px -3px rgba(15, 23, 42, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary/20 selection:text-secondary">
+<!-- TopNavBar Component -->
+<nav class="bg-surface/60 backdrop-blur-md fixed top-0 w-full border-b border-outline-variant z-50">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<a class="text-body-lg font-body-lg font-bold text-primary tracking-tight" href="#">Afsal K J</a>
+<div class="hidden md:flex gap-8 items-center text-body-md font-body-md">
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1 opacity-80 scale-95 transition-all" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#skills">Skills</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#projects">Projects</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="#contact">Contact</a>
+</div>
+<a class="hidden md:inline-flex px-6 py-2 bg-primary text-on-primary rounded font-label-mono text-label-mono hover:bg-surface-tint transition-colors duration-200" href="#contact">
+                Hire Me
+            </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-[80px]">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center bg-grid-pattern py-section-padding-mobile md:py-section-padding px-gutter" id="home">
+<div class="max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="col-span-1 md:col-span-8 flex flex-col items-start gap-6 relative z-10">
+<p class="text-label-mono font-label-mono text-secondary">&gt; HELLO WORLD</p>
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg-mobile md:font-display-lg text-primary max-w-4xl">
+                        Building Robust Solutions with <br class="hidden md:block"/>
+<span class="text-secondary">Python</span> &amp; Fullstack Tech.
+                    </h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl">
+                        I'm Afsal K J, a Python Fullstack Developer specializing in Django, scalable databases, and modern frontend interfaces. I translate complex logic into clean, functional code.
+                    </p>
+<div class="flex flex-wrap gap-4 mt-4">
+<a class="px-8 py-3 bg-secondary text-on-secondary rounded font-label-mono text-label-mono hover:bg-on-secondary-container transition-colors duration-200" href="#contact">
+                            Contact Me
+                        </a>
+<a class="px-8 py-3 border border-outline text-secondary rounded font-label-mono text-label-mono hover:bg-surface-container-low transition-colors duration-200" href="#projects">
+                            View Projects
+                        </a>
+</div>
+</div>
+</div>
+<!-- Decorative Tech Element -->
+<div class="absolute bottom-10 right-10 text-outline-variant opacity-20 pointer-events-none hidden lg:block">
+<span class="material-symbols-outlined" style="font-size: 200px;">terminal</span>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-padding-mobile md:py-section-padding px-gutter bg-surface-bright" id="about">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="col-span-1 md:col-span-4">
+<h2 class="text-headline-md font-headline-md text-primary mb-4">About Me</h2>
+<div class="h-1 w-12 bg-secondary"></div>
+</div>
+<div class="col-span-1 md:col-span-8 text-body-lg font-body-lg text-on-surface-variant space-y-6">
+<p>
+                            As a Fullstack Developer with a strong foundation in Python, I engineer systems that are both resilient on the backend and intuitive on the frontend. My approach is rooted in clean architecture, precise database modeling, and performant API design.
+                        </p>
+<p>
+                            I thrive in environments that demand logical problem-solving and technical rigor. Whether it's architecting a complex Django backend, optimizing SQL queries, or crafting responsive user interfaces with modern CSS frameworks, I am dedicated to delivering production-ready software that scales.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-padding-mobile md:py-section-padding px-gutter bg-surface" id="skills">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col items-center mb-16 text-center">
+<h2 class="text-headline-md font-headline-md text-primary mb-4">Technical Stack</h2>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-2xl">The tools, languages, and frameworks I use to build robust applications.</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<!-- Python -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">code</span>
+<span class="font-label-mono text-label-mono">Python</span>
+</div>
+<!-- Django -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">developer_board</span>
+<span class="font-label-mono text-label-mono">Django</span>
+</div>
+<!-- PostgreSQL -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">database</span>
+<span class="font-label-mono text-label-mono">PostgreSQL</span>
+</div>
+<!-- MySQL -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">dns</span>
+<span class="font-label-mono text-label-mono">MySQL</span>
+</div>
+<!-- Git -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">account_tree</span>
+<span class="font-label-mono text-label-mono">Git</span>
+</div>
+<!-- JavaScript -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">javascript</span>
+<span class="font-label-mono text-label-mono">JavaScript</span>
+</div>
+<!-- HTML -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">html</span>
+<span class="font-label-mono text-label-mono">HTML</span>
+</div>
+<!-- CSS -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">css</span>
+<span class="font-label-mono text-label-mono">CSS</span>
+</div>
+<!-- Bootstrap -->
+<div class="bg-surface-bright border border-outline-variant p-6 rounded flex flex-col items-center justify-center gap-3 hover:bg-secondary hover:text-on-secondary hover:border-secondary transition-all duration-300 ambient-shadow-hover group">
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-on-secondary">web</span>
+<span class="font-label-mono text-label-mono">Bootstrap</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-section-padding-mobile md:py-section-padding px-gutter bg-surface-bright" id="projects">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-12 border-b border-outline-variant pb-4">
+<h2 class="text-headline-md font-headline-md text-primary">Projects</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project 1 -->
+<article class="bg-on-secondary border border-outline-variant rounded overflow-hidden flex flex-col group ambient-shadow-hover transition-shadow duration-300">
+<div class="h-48 overflow-hidden bg-surface-container flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, modern dashboard interface showing data analytics with charts and graphs. Professional, clean design, minimalist aesthetic with high contrast, primarily white and dark slate with sharp blue accents." src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW6C7yRvWJFFQAE1cR90uXaa8aS385UI0UonA_7ZwyQw&s=10"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-body-lg font-headline-md font-bold text-primary mb-2 group-hover:text-secondary transition-colors">Student Management System</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6 flex-1">
+                                 Developed a Django-based Student Management System to manage student records, courses, departments, and academic information. Implemented CRUD operations, search functionality, authentication, and an admin dashboard.
+                            </p>
+<div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-surface-variant">
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">Python</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">Django</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">MySQL</span>
+</div>
+</div>
+</article>
+<!-- Project 2 -->
+<article class="bg-on-secondary border border-outline-variant rounded overflow-hidden flex flex-col group ambient-shadow-hover transition-shadow duration-300">
+<div class="h-48 overflow-hidden bg-surface-container flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, minimalist kanban board or task management interface on a computer screen. Highly organized layout, light mode styling, professional corporate aesthetic with precise typography." src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSca3dvwjx1yKqR5ZrptcrAiKMwkf28rOgPHF_2LC33sQ&s=10"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-body-lg font-headline-md font-bold text-primary mb-2 group-hover:text-secondary transition-colors">Blog Website</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6 flex-1">
+                                Created a dynamic blog platform using Django where users can register, create and manage blog posts, add comments, search articles, and organize posts by categories. Used Django ORM and authentication for secure data management.
+                            </p>
+<div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-surface-variant">
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">JS</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">Python</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">MySQL</span>
+</div>
+</div>
+</article>
+<!-- Project 3 -->
+<article class="bg-on-secondary border border-outline-variant rounded overflow-hidden flex flex-col group ambient-shadow-hover transition-shadow duration-300">
+<div class="h-48 overflow-hidden bg-surface-container flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Abstract representation of data flow and database connections. Connecting nodes, glowing lines on a stark white background. Very technical, clean, modern corporate minimalism." src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIgeuVfNAC4J3QLng-BV9mmqRPmKlpeQ74UUpuT5SQSw&s=10"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-body-lg font-headline-md font-bold text-primary mb-2 group-hover:text-secondary transition-colors">Online Book Store</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-6 flex-1">
+                                Built an e-commerce-style book store using Django with book listings, search and filtering, shopping cart functionality, user authentication, and order history. Implemented database relationships using Django ORM.
+                            </p>
+<div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-surface-variant">
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">Python</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">JS</span>
+<span class="px-2 py-1 bg-surface-container text-on-surface text-xs font-label-mono rounded">Django</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-padding-mobile md:py-section-padding px-gutter bg-surface" id="contact">
+<div class="max-w-container-max mx-auto">
+<div class="bg-on-secondary border border-outline-variant rounded p-8 md:p-16 text-center max-w-4xl mx-auto">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4">mail</span>
+<h2 class="text-headline-md font-headline-md text-primary mb-6">Let's Build Something Together</h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
+                        Currently open for new opportunities and challenging projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+<div class="flex flex-col md:flex-row justify-center gap-8 mb-10">
+<div class="flex items-center gap-3 justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">call</span>
+<a class="text-body-lg font-body-lg font-medium text-primary hover:text-secondary transition-colors" href="tel:1234567890">9744865164</a>
+</div>
+<div class="flex items-center gap-3 justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">email</span>
+<a class="text-body-lg font-body-lg font-medium text-primary hover:text-secondary transition-colors" href="mailto:afsalkjamal18@gmail.com">afsalkj123@gmail.com</a>
+</div>
+</div>
+<a class="inline-flex px-8 py-3 bg-secondary text-on-secondary rounded font-label-mono text-label-mono hover:bg-on-secondary-container transition-colors duration-200" href="mailto:afsalkj123@gmail.com">
+                        Say Hello
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full py-section-padding-mobile md:py-8">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter max-w-container-max mx-auto gap-4">
+<div class="text-headline-md font-headline-md text-primary">
+                Afsal K J
+            </div>
+<p class="text-body-md font-body-md text-on-surface-variant text-center">
+                © 2026 Afsal K J. All rights reserved.
+            </p>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-secondary transition-all text-body-md font-body-md font-normal" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-secondary transition-all text-body-md font-body-md font-normal" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-secondary transition-all text-body-md font-body-md font-normal" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+</body></html>
